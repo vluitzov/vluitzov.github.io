@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dodoqu豆豆_豆豆轻护肤品牌_温和保湿修护</title>
+<meta name="description" content="dodoqu豆豆是专注温和保湿与屏障修护的轻护肤品牌，提供洁面、精华、面霜与身体护理系列，适合敏感肌日常使用。">
+<meta name="keywords" content="dodoqu豆豆,豆豆轻护肤,温和保湿修护,敏感肌保湿,豆豆面霜,豆豆精华">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "dodoqu豆豆",
+  "alternateName": "豆豆轻护肤",
+  "description": "dodoqu豆豆是专注温和保湿与屏障修护的轻护肤品牌，适合敏感肌日常使用。",
+  "url": "https://www.dodoqu.example",
+  "slogan": "温和一点，肌肤自在一点",
+  "foundingDate": "2018-05-20"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "dodoqu豆豆",
+  "url": "https://www.dodoqu.example",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f8a70;
+  --brand-2:#2fb39a;
+  --brand-3:#7fd8c4;
+  --accent:#e8a33d;
+  --ink:#1d2b2a;
+  --ink-2:#3d5250;
+  --line:#dfe9e6;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,138,112,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5vw;max-width:var(--maxw);margin:0 auto}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:#e3f3ee;color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;
+}
+.top-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  color:var(--ink-2);font-size:.9rem;transition:.2s;
+}
+.top-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e8f6f2 0%,#f4f9f7 55%,#fdf6e9 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 4.6rem}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand);background:#dff2ec;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.85rem,4.4vw,2.85rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--brand-3);padding-bottom:2px}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);transition:.22s;
+}
+.btn:hover{background:#177a63;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:#fff;color:var(--brand)}
+.btn.ghost:hover{background:#eefaf6}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;right:-8px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2);border-left:4px solid var(--accent);
+  max-width:190px;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,1.95rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  background:#fff;min-width:0;width:12rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none}
+.search-box button{border-radius:999px;border:1px solid var(--brand);background:#fff;color:var(--brand);padding:.45rem 1rem;font-size:.88rem}
+.search-hint{font-size:.86rem;color:var(--ink-2);min-height:1.4em;margin:.2rem 0 1rem}
+
+/* Product grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card.hidden{display:none}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.tagline{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.price{font-weight:700;color:var(--brand)}
+.actions{display:flex;gap:.35rem}
+.icon-btn{
+  background:#f0f8f5;border:1px solid var(--line);border-radius:9px;padding:.3rem .55rem;
+  font-size:.82rem;color:var(--ink-2);transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.on{background:#e7f6f1;border-color:var(--brand);color:var(--brand);font-weight:700}
+.icon-btn.like.on{background:#fdf0e0;border-color:var(--accent);color:#a56614}
+
+/* Formula strip */
+.formula{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:var(--bg);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:inline-block;font-weight:800;color:var(--brand-3);font-size:1.3rem;letter-spacing:1px;
+}
+.step h3{margin:.35rem 0 .4rem;font-size:1.05rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* About + image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:5/4}
+.split h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.2rem 0 .8rem}
+.split p{color:var(--ink-2)}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.facts li{padding-left:1.5rem;position:relative;font-size:.94rem;color:var(--ink-2)}
+.facts li::before{content:"◆";position:absolute;left:0;color:var(--brand-2);font-size:.75rem;top:.35rem}
+
+/* Journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.article:hover{border-color:var(--brand-3);box-shadow:var(--shadow);transform:translateY(-4px)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-inner{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article time{font-size:.78rem;color:var(--ink-2)}
+.article h3{margin:0;font-size:1.03rem;line-height:1.5}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article .more{margin-top:auto;font-size:.88rem;font-weight:600;background:none;border:0;padding:.4rem 0;color:var(--brand);text-align:left}
+.article-body{display:none;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.7rem}
+.article.open .article-body{display:block}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:600;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#2fb39a 100%);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;display:grid;gap:1.4rem;
+  grid-template-columns:1.4fr 1fr;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta-band p{margin:0;color:#e8faf5;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand);border-color:#fff}
+.cta-band .btn:hover{background:#f0fdf9}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:0;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);
+  border-radius:999px;padding:.7rem 1.1rem;color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#d7f5ee}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:2px}
+
+/* Footer */
+footer.site-footer{background:#16302b;color:#cfe6e0;margin-top:3rem;padding:3rem 0 2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:.2rem 0 .8rem}
+footer p,footer li{font-size:.88rem;color:#a9c7c0}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#cfe6e0}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fb0a9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16302b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:5vw;bottom:2rem;background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:#177a63}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3rem 0}
+  .hero-visual{max-width:520px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;box-shadow:var(--shadow)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .6rem;border-radius:8px}
+  .hero-stats{gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  section{padding:2.8rem 0}
+  .cta-band{padding:1.8rem 1.3rem}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;max-width:none;margin-top:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">dodoqu<span>豆豆</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#formula">配方理念</a></li>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#journal">护肤日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系订阅</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="top-btn" id="copyLink" type="button">复制链接</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">温和护理 · 屏障优先</span>
+        <h1 id="hero-title">dodoqu豆豆，让肌肤在<em>轻柔保湿</em>里慢慢变好</h1>
+        <p class="lead">dodoqu豆豆坚持“少一点添加，多一点耐心”的轻护肤思路：从洁面到面霜，每一支产品都围绕保湿、舒缓和屏障修护展开，给敏感肌与换季肌肤一份稳定可靠的日常方案。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">查看豆豆系列</a>
+          <a class="btn ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28天</strong>平均屏障修护观察周期</div>
+          <div><strong>12年</strong>敏感肌配方研究积累</div>
+          <div><strong>96%</strong>用户表示肤感清爽不黏腻</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=70" alt="dodoqu豆豆温和保湿精华液与乳霜摆放在浅绿色台面上" width="900" height="1125" loading="eager">
+        <div class="hero-badge">dodoqu豆豆轻护肤 · 屏障修护系列 · 换季稳定护理方案</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Product Line</span>
+        <h2 id="products-title">dodoqu豆豆产品系列：从清洁到修护的完整保湿链路</h2>
+        <p>按照“洁净—补水—锁水—修护”的顺序组织，豆豆系列覆盖早晚基础护理，帮助肌肤建立稳定节奏。点击标签筛选，或使用搜索框查找你关心的成分与功效。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="clean" type="button">洁面</button>
+        <button class="chip" data-filter="serum" type="button">精华</button>
+        <button class="chip" data-filter="cream" type="button">面霜</button>
+        <button class="chip" data-filter="body" type="button">身体</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索成分、功效或产品名" aria-label="搜索产品">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="productGrid">
+
+        <article class="card" data-cat="clean" data-name="氨基酸洁面啫喱 温和清洁 不紧绷">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆氨基酸洁面啫喱透明瓶身，展现温和清洁质地" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">温和清洁</span>
+            <h3>豆豆氨基酸洁面啫喱</h3>
+            <p>弱酸性配方搭配氨基酸表活，洗后不假滑、不紧绷，适合晨间与敏感期使用。</p>
+            <div class="card-meta">
+              <span class="price">¥79 / 150ml</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆氨基酸洁面啫喱点赞">赞 <span>128</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆氨基酸洁面啫喱">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="serum" data-name="玻尿酸保湿精华 补水 舒缓泛红">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆玻尿酸保湿精华滴管瓶，主打补水与舒缓泛红" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">深度补水</span>
+            <h3>豆豆玻尿酸保湿精华</h3>
+            <p>多重分子量透明质酸叠加泛醇，逐层补水并缓解干燥紧绷，乳液质地易吸收。</p>
+            <div class="card-meta">
+              <span class="price">¥169 / 30ml</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆玻尿酸保湿精华点赞">赞 <span>264</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆玻尿酸保湿精华">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cream" data-name="神经酰胺修护面霜 屏障 锁水">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆神经酰胺修护面霜罐装，强调屏障锁水能力" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">屏障修护</span>
+            <h3>豆豆神经酰胺修护面霜</h3>
+            <p>神经酰胺与角鲨烷协同补充皮脂膜，厚而不闷，特别适合秋冬与空调房环境。</p>
+            <div class="card-meta">
+              <span class="price">¥219 / 50g</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆神经酰胺修护面霜点赞">赞 <span>347</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆神经酰胺修护面霜">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="serum" data-name="积雪草舒缓精华 泛红 敏感">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆积雪草舒缓精华用于缓解敏感肌泛红" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">舒缓退红</span>
+            <h3>豆豆积雪草舒缓精华</h3>
+            <p>高纯度积雪草提取物配合依克多因，日常维稳，换季或熬夜后修护更从容。</p>
+            <div class="card-meta">
+              <span class="price">¥189 / 30ml</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆积雪草舒缓精华点赞">赞 <span>512</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆积雪草舒缓精华">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="body" data-name="燕麦身体乳 保湿 干燥">
+          <img src="https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆燕麦保湿身体乳使用后肌肤柔润" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">身体保湿</span>
+            <h3>豆豆燕麦保湿身体乳</h3>
+            <p>燕麦β-葡聚糖与乳木果脂结合，改善小腿与手肘干燥，留香清淡不刺激。</p>
+            <div class="card-meta">
+              <span class="price">¥129 / 300ml</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆燕麦保湿身体乳点赞">赞 <span>96</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆燕麦保湿身体乳">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cream" data-name="轻透保湿凝霜 夏季 清爽">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆轻透保湿凝霜适合夏季清爽护肤场景" width="700" height="525" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">清爽锁水</span>
+            <h3>豆豆轻透保湿凝霜</h3>
+            <p>水感凝霜质地，油皮与混油皮也能安心保湿；夜间厚涂可当睡眠面膜使用。</p>
+            <div class="card-meta">
+              <span class="price">¥159 / 45g</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="为豆豆轻透保湿凝霜点赞">赞 <span>203</span></button>
+                <button class="icon-btn fav" type="button" aria-label="收藏豆豆轻透保湿凝霜">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULA -->
+  <section class="formula" id="formula" aria-labelledby="formula-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Formula Philosophy</span>
+        <h2 id="formula-title">四步保湿逻辑：dodoqu豆豆如何安排一天的皮肤节奏</h2>
+        <p>许多肌肤问题并非源于“护理不够”，而是步骤过载。豆豆把护肤简化为四个清晰动作，每一步都有明确目标，减少叠加负担，也更容易长期坚持。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>洁净但不剥夺</h3>
+          <p>清晨只需清水或少量啫喱，晚间卸除防晒后再洁面。豆豆洁面系列以弱酸性配方贴近皮肤天然环境，避免过度清洁造成的干燥反弹。</p>
+        </div>
+        <div class="step">
+          <h3>补水看层次</h3>
+          <p>爽肤水与精华承担即时补水任务，水溶性保湿因子帮助角质层恢复充盈状态，为后续锁水步骤打基础，肤感追求清透而非黏腻。</p>
+        </div>
+        <div class="step">
+          <h3>锁水靠脂质</h3>
+          <p>面霜中的神经酰胺、角鲨烷与植物甾醇构成仿生皮脂膜，减少经皮水分流失。用量不必多，关键在于均匀覆盖与按季节调整质地。</p>
+        </div>
+        <div class="step">
+          <h3>修护要耐心</h3>
+          <p>屏障修护通常需要连续数周稳定护理。dodoqu豆豆建议记录使用期间肌肤状态变化，减少频繁更换产品，让皮肤获得修复时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="container split">
+      <div>
+        <span class="kicker">About dodoqu豆豆</span>
+        <h2 id="brand-title">一个从“换季总泛红”开始的小小实验室</h2>
+        <p>dodoqu豆豆诞生于一支敏感肌护理研究小组。团队成员在长期观察中发现，很多用户并非缺少昂贵产品，而是缺少一套足够温和、成分清晰、可以长期执行的日常方案。于是我们把配方表缩短，把功效目标收拢到保湿与屏障修护两件事上。</p>
+        <p>品牌视觉以豆绿色为主调，强调“轻”和“稳”：轻，是负担轻、步骤轻；稳，是肌肤状态稳、使用体验稳。我们希望用户在忙碌生活里，也能用几分钟完成一次不焦虑的护理。</p>
+        <ul class="facts">
+          <li>原料筛选优先考虑低刺激与可追溯来源，核心保湿成分公开标注浓度区间。</li>
+          <li>每款产品上市前完成多轮肤感测试，覆盖干性、油性与敏感性肌肤人群。</li>
+          <li>包装采用可回收材料，瓶身结构尽量简化，减少不必要的过度印刷。</li>
+          <li>客服与成分顾问共同响应咨询，针对使用顺序与搭配给出具体建议。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=70" alt="dodoqu豆豆研发人员在实验室记录温和保湿配方数据" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journal-title">dodoqu豆豆护肤日志：把保湿与屏障修护讲清楚</h2>
+        <p>这里记录我们关于成分、肤感与生活场景的观察，内容围绕豆豆轻护肤理念展开，帮助你把护理判断落到日常选择里。</p>
+      </div>
+      <div class="journal-grid">
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆护肤日志：冬季室内暖气环境下的保湿策略" width="700" height="438" loading="lazy">
+          <div class="article-inner">
+            <time datetime="2026-11-08">2026年11月8日</time>
+            <h3>暖气房里脸发干？先调整面霜质地再谈补水</h3>
+            <p>冬季室内湿度下降，水分蒸发速度变快，单纯叠加精华往往不够，锁水步骤需要更扎实的脂质支持。</p>
+            <button class="more" type="button">展开阅读</button>
+            <div class="article-body">建议把豆豆神经酰胺修护面霜放在护肤最后一步，取黄豆大小在掌心温热后按压上脸，重点照顾两颊与鼻翼。若白天需要叠加防晒，可先用轻透保湿凝霜打底，避免厚重搓泥。晚间空调房间里，可在面霜后薄涂一层身体乳质地的保湿产品，加强封闭。</div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆护肤日志：敏感肌换季屏障修护观察记录" width="700" height="438" loading="lazy">
+          <div class="article-inner">
+            <time datetime="2026-10-21">2026年10月21日</time>
+            <h3>换季泛红期，护肤步骤做减法的三个判断</h3>
+            <p>当皮肤出现刺痛或泛红时，继续叠加功效型产品通常适得其反，豆豆建议先回到基础保湿。</p>
+            <button class="more" type="button">展开阅读</button>
+            <div class="article-body">判断一，洁面后是否有明显紧绷；判断二，涂抹产品时是否刺痛；判断三，泛红是否在温度回升后缓解。若前两项同时出现，应暂停去角质与高浓度酸类，改用豆豆积雪草舒缓精华与修护面霜，连续护理三到七天并观察变化。</div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=70" alt="dodoqu豆豆护肤日志：玻尿酸保湿精华的正确用量与手法" width="700" height="438" loading="lazy">
+          <div class="article-inner">
+            <time datetime="2026-09-30">2026年9月30日</time>
+            <h3>玻尿酸不是越多越好：用量与手法的实际经验</h3>
+            <p>很多人把精华当作“越多越有效”，结果反而觉得黏腻、闷痘，其实关键在于用量与后续锁水。</p>
+            <button class="more" type="button">展开阅读</button>
+            <div class="article-body">豆豆玻尿酸保湿精华每次两到三滴即可覆盖全脸，用掌心按压比来回揉搓更服帖。若在干燥环境中单独使用玻尿酸精华而未补面霜，可能出现“越用越干”的错觉，因此后续锁水步骤不可省略。也可以将精华与面霜在手心混合后一次上脸，简化流程。</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于dodoqu豆豆的常见问题</h2>
+        <p>以下问题来自成分顾问与用户咨询的高频记录，内容会随产品更新持续补充。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>dodoqu豆豆适合哪些肤质？</summary>
+          <p>豆豆系列以温和保湿与屏障修护为核心，适合干性、混合性与敏感性肌肤日常使用。油性肌肤可优先选择轻透保湿凝霜与氨基酸洁面啫喱，减少厚重感。若正处于明显过敏或破损状态，建议先咨询皮肤科医生。</p>
+        </details>
+        <details>
+          <summary>换季泛红时应该先停用还是继续坚持？</summary>
+          <p>轻微泛红可简化步骤后继续基础护理，重点做好清洁、保湿与防晒。若出现持续刺痛、渗出或大面积红肿，应暂停全部护肤并就医。豆豆更建议在皮肤稳定期建立护理习惯，而不是在问题出现时频繁试新。</p>
+        </details>
+        <details>
+          <summary>神经酰胺修护面霜和轻透保湿凝霜如何选择？</summary>
+          <p>面霜偏重脂质补充与封闭锁水，适合干燥、空调房与夜间修护；凝霜质地更轻薄，适合白天打底或油性肌肤夏季使用。两者可以搭配使用，比如白天用凝霜、夜间用面霜。</p>
+        </details>
+        <details>
+          <summary>产品开封后多久用完比较合适？</summary>
+          <p>一般建议精华类在三到六个月内用完，面霜与洁面在六到十二个月内用完。请存放在阴凉避光处，取用面霜时尽量使用洁净勺具，避免指甲直接接触膏体。若气味或质地发生明显变化，请停止使用。</p>
+        </details>
+        <details>
+          <summary>如何获取豆豆系列新品与活动信息？</summary>
+          <p>可在页面下方填写邮箱订阅豆豆通讯，我们会发送新品上线、成分解读与会员活动通知，频率控制在每月两到三次，并支持随时退订。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅豆豆通讯，获取温和保湿与屏障修护建议</h2>
+          <p>每月两到三封，包含新品信息、季节护理清单与成分小课堂。留下邮箱，即可收到豆豆轻护肤入门指南。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm">
+          <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>dodoqu豆豆</h3>
+        <p>专注温和保湿与屏障修护的轻护肤品牌。少一点添加，多一点耐心，帮助敏感肌找到稳定的日常护理节奏。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">洁面系列</a></li>
+          <li><a href="#products">精华系列</a></li>
+          <li><a href="#products">面霜系列</a></li>
+          <li><a href="#products">身体护理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解豆豆</h3>
+        <ul>
+          <li><a href="#formula">配方理念</a></li>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#journal">护肤日志</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#contact">邮件订阅</a></li>
+          <li><a href="#contact">成分顾问咨询</a></li>
+          <li><a href="#contact">配送与退换</a></li>
+          <li><a href="#contact">隐私政策</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 dodoqu豆豆 保留所有权利</span>
+      <span>温和保湿 · 屏障修护 · 敏感肌日常护理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给朋友'); },
+        function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制，可分享给朋友'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var hint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    if(kw){
+      hint.textContent = shown ? '找到 ' + shown + ' 款与“' + kw + '”相关的豆豆产品' : '没有找到匹配的产品，试试“保湿”“神经酰胺”或“舒缓”';
+    } else if(activeFilter !== 'all'){
+      hint.textContent = '已筛选出 ' + shown + ' 款产品';
+    } else {
+      hint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  document.getElementById('searchInput').addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? n + 1 : n - 1;
+      toast(on ? '感谢你的认可，已为这款豆豆产品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已收藏到你的豆豆清单' : '已从清单移除');
+    });
+  });
+
+  /* 文章展开 */
+  document.querySelectorAll('.article .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var open = art.classList.toggle('open');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+    });
+  });
+
+  /* 订阅反馈 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    if(!input.value || input.value.indexOf('@') === -1){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，豆豆入门指南已发送至你的邮箱');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+    /* 导航高亮 */
+    var sections = document.querySelectorAll('main section[id]');
+    var current = '';
+    sections.forEach(function(sec){
+      if(window.scrollY >= sec.offsetTop - 140) current = sec.id;
+    });
+    document.querySelectorAll('.site-nav a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
